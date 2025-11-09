@@ -1,0 +1,36 @@
+{
+    "cost_levels": {
+        "LOW": {
+            "symbol": "$",
+            "description": "Chi phí thấp (Dưới 100,000 VND/người/lần).",
+            "tags": [
+                {"key": "amenity", "value": ["fast_food", "takeaway", "food_court", "vendor"]},
+                {"key": "leisure", "value": ["park", "garden"]},
+                {"key": "tourism", "value": ["viewpoint", "attraction"], "min_fee": 0} 
+            ]
+        },
+        "MEDIUM": {
+            "symbol": "$$",
+            "description": "Chi phí trung bình (100,000 - 500,000 VND/người/lần).",
+            "tags": [
+                {"key": "amenity", "value": ["restaurant", "cafe", "pub", "bar"]},
+                {"key": "shop", "value": ["mall", "department_store", "market"]},
+                {"key": "tourism", "value": ["museum", "gallery", "historic"]},
+                {"key": "leisure", "value": ["sports_centre"]}
+            ]
+        },
+        "HIGH": {
+            "symbol": "$$$",
+            "description": "Chi phí cao (Trên 500,000 VND/người/lần).",
+            "tags": [
+                {"key": "amenity", "value": ["fine_dining"]},
+                {"key": "shop", "value": ["luxury", "boutique", "jewelry"]},
+                {"key": "tourism", "value": ["hotel"], "min_rating": 4.0},
+                {"key": "leisure", "value": ["resort"]}
+            ]
+        }
+    },
+    
+    "default_cost": "MEDIUM",
+    "notes": "Hệ thống sẽ gán mức chi phí Cao nhất tìm được cho một POI. Nếu không tìm thấy tag nào, sẽ gán mức Mặc định (MEDIUM)."
+}

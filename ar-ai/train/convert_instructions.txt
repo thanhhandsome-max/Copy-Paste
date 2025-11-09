@@ -1,0 +1,14 @@
+After training, convert SavedModel to TF.js format (so frontend can load it):
+
+1) Install tensorflowjs (in same python env):
+   pip install tensorflowjs
+
+2) Convert:
+   tensorflowjs_converter --input_format=tf_saved_model ./saved_model ./frontend/model
+
+This will create a directory `frontend/model` with `model.json` and shard files.
+
+Alternative (Keras H5 -> TF.js):
+   tensorflowjs_converter --input_format=keras ./best.h5 ./frontend/model
+
+Make sure the frontend serves the `frontend/model` directory over HTTP (e.g., via simple http server or bundler).

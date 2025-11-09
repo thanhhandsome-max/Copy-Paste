@@ -1,0 +1,58 @@
+{
+  "format": "layers-model",
+  "generatedBy": "TensorFlow.js tfjs-layers v4.14.0",
+  "convertedBy": "Placeholder - Train your model first",
+  "modelTopology": {
+    "class_name": "Sequential",
+    "config": {
+      "name": "sequential",
+      "layers": [
+        {
+          "class_name": "InputLayer",
+          "config": {
+            "batch_input_shape": [null, 224, 224, 3],
+            "dtype": "float32",
+            "sparse": false,
+            "name": "input"
+          }
+        },
+        {
+          "class_name": "Dense",
+          "config": {
+            "units": 2,
+            "activation": "softmax",
+            "use_bias": true,
+            "kernel_initializer": {
+              "class_name": "GlorotUniform",
+              "config": { "seed": null }
+            },
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "name": "dense"
+          }
+        }
+      ]
+    },
+    "keras_version": "2.13.0",
+    "backend": "tensorflow"
+  },
+  "weightsManifest": [
+    {
+      "paths": ["group1-shard1of1.bin"],
+      "weights": [
+        {
+          "name": "dense/kernel",
+          "shape": [150528, 2],
+          "dtype": "float32"
+        },
+        {
+          "name": "dense/bias",
+          "shape": [2],
+          "dtype": "float32"
+        }
+      ]
+    }
+  ]
+}

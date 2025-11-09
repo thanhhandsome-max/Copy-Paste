@@ -1,0 +1,19 @@
+# Python dependencies for AR-AI training
+# Install: pip install -r requirements.txt
+
+# Deep learning framework (CPU-only for Windows compatibility)
+tensorflow-cpu==2.15.0
+
+# Core scientific computing
+numpy<2.0.0
+
+# Image processing
+opencv-python
+Pillow
+
+# Optional: visualization and progress
+matplotlib
+tqdm
+
+# Install tensorflowjs separately after tensorflow:
+# pip install tensorflowjs
